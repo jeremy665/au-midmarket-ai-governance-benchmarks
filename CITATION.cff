@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Australian Mid-Market AI Governance, ROI & Implementation Benchmarks (2026)"
+message: "If you use these open Australian AI planning and governance datasets, please cite this repository or its Zenodo DOI."
+type: dataset
+authors:
+  - name: "The AI Consultancy Australia"
+    website: "https://theaiconsultancy.com.au/"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+url: "https://theaiconsultancy.com.au/ai-governance-australia/"
+keywords:
+  - australia ai governance
+  - privacy act 1988
+  - australian privacy principles
+  - ai consultancy australia
+  - mid-market workflow automation
+  - agentic ai benchmarks

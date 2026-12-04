@@ -1,0 +1,79 @@
+{
+  "title": "Australian Mid-Market AI Governance, ROI & Implementation Benchmarks (2026 Open CSV Dataset)",
+  "upload_type": "dataset",
+  "description": "Open CC-BY-4.0 collection of five machine-readable CSV reference tables for Australian mid-market organisations (10 to 250 staff): conservative 46-week AUD AI ROI modelling assumptions, Privacy Act 1988 Australian Privacy Principles (APP 1/3/5/6/8/11) technical controls, deterministic-vs-agentic workflow architecture rules, AU sector stack compliance mappings (accounting, legal, healthcare/NDIS, HR, supply chain, mining, agriculture), and regional delivery profiles across Sydney, Melbourne, Brisbane, Gold Coast, and Perth.",
+  "creators": [
+    {
+      "name": "The AI Consultancy Australia",
+      "affiliation": "Australian AI Engineering & Governance Benchmarks"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "ai governance australia",
+    "privacy act 1988",
+    "australian privacy principles",
+    "ai consultancy australia",
+    "workflow automation benchmarks",
+    "agentic ai",
+    "mid-market roi aud",
+    "open dataset 2026"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://theaiconsultancy.com.au/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-governance-australia/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-automation-agency-australia/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-consulting-firm/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-implementation-australia/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-for-accounting-and-legal-australia/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-for-healthcare-supply-chain-hr-australia/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-consulting-sydney/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-consulting-melbourne/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-consulting-brisbane/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://theaiconsultancy.com.au/ai-consulting-perth/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

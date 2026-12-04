@@ -1,0 +1,7 @@
+sector_id,sector_label,working_weeks_au,default_loaded_hourly_aud,conservative_capture_low,conservative_capture_high,first_lever_priority,typical_au_stack,reference_tool
+wholesale,"Wholesale, Distribution & Trade",46,62,0.30,0.48,orders,"ERP, Xero/MYOB, Cin7, email POs, supplier price lists",https://theaiconsultancy.com.au/
+professional,"Accounting, Legal & Advisory Firms",46,94,0.24,0.42,finance,"Practice management, Xero/BGL, LEAP/iManage, client email",https://theaiconsultancy.com.au/ai-for-accounting-and-legal-australia/
+construction,"Construction, Engineering & Field Services",46,78,0.25,0.44,quoting,"Simpro/ServiceM8/Procore, tenders, supplier dockets, Xero",https://theaiconsultancy.com.au/ai-consulting-brisbane/
+ecommerce,"E-Commerce, Retail & Multi-Site Brands",46,58,0.32,0.50,visibility,"Shopify/WooCommerce, Cin7/NetSuite, 3PL portals, helpdesk",https://theaiconsultancy.com.au/ai-consulting-melbourne/
+healthcare,"Allied Health, Clinics & NDIS Providers",46,72,0.22,0.38,support,"Cliniko/Halaxy, PRODA/NDIS portals, referral inbox, SOPs",https://theaiconsultancy.com.au/ai-for-healthcare-supply-chain-hr-australia/
+saas,"B2B Software & Digital Services",46,88,0.28,0.46,visibility,"HubSpot/Pipedrive, Linear/Jira, M365, billing and analytics",https://theaiconsultancy.com.au/ai-consulting-sydney/
