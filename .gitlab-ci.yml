@@ -1,0 +1,12 @@
+pages:
+  stage: deploy
+  image: alpine:latest
+  script:
+    - mkdir -p public/datasets
+    - cp index.html public/index.html
+    - cp datasets/*.csv public/datasets/
+  artifacts:
+    paths:
+      - public
+  rules:
+    - if: $CI_COMMIT_BRANCH == "main"

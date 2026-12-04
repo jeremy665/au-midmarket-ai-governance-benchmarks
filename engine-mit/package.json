@@ -1,0 +1,12 @@
+{
+  "name": "au-ai-roi-governance-engine",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Zero-dependency MIT JavaScript engine for conservative 46-week Australian AUD AI ROI modelling, Privacy Act 1988 APP risk checks, and deterministic-vs-agentic workflow selection.",
+  "homepage": "https://theaiconsultancy.com.au/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremy665/au-midmarket-ai-governance-benchmarks.git"
+  }
+}
