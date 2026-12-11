@@ -24,6 +24,14 @@ Zero personal data, zero client-identifiable records, and zero proprietary secre
 - [AI Strategy Consulting & 6-Point Readiness Checklist](https://theaiconsultancy.com.au/ai-strategy-and-readiness/)
 - [AI Consulting for Small Business Australia (Build-vs-Buy Fit Check)](https://theaiconsultancy.com.au/ai-consulting-small-business-australia/)
 
+## 2026 Australian AI Buyer & Governance Guides
+
+- [How to choose an AI consulting firm in Australia: a 2026 buyer's scorecard](https://jeremy665.github.io/au-midmarket-ai-governance-benchmarks/ai-consulting-firm-australia-scorecard.html)
+- [AI automation agency or in-house build? An evaluation playbook for Australian SMEs](https://au-mid-market-ai-governance-benchmarks.readthedocs.io/en/latest/ai-automation-agency-vs-in-house-australia/)
+- [AI consulting for small business in Australia: what a 10 to 50 person team should actually buy first](https://australian-ai-business-guides.gitbook.io/australian-ai-business-guides-docs/ai-consulting-small-business-australia)
+- [An AI governance framework for Australian businesses: Privacy Act 1988, the APPs and the new automated decision rules](https://graph.org/An-AI-governance-framework-for-Australian-businesses-Privacy-Act-1988-the-APPs-and-the-new-automated-decision-rules-12-11)
+- [What AI consulting costs in Australia: scope drivers, engagement models, and how to model ROI before you sign](https://aucoreai.mataroa.blog/blog/what-ai-consulting-costs-in-australia-scope-drivers-engagement-models-and-how-to-model-roi-before-you-sign/)
+
 ## License
 
 Creative Commons Attribution 4.0 International (**CC-BY-4.0**). Operational reference datasets only; not formal legal advice.
