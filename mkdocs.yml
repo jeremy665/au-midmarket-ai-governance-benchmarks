@@ -1,11 +1,12 @@
 site_name: Australian Mid-Market AI Governance & ROI Benchmarks (2026)
-site_url: https://au-midmarket-ai-governance-benchmarks.readthedocs.io/
+site_url: https://au-mid-market-ai-governance-benchmarks.readthedocs.io/en/latest/
 site_description: Open CC-BY-4.0 datasets and MIT engineering reference for Australian Privacy Act 1988 AI controls, 46-week AUD ROI modelling, and regional AI delivery.
 repo_url: https://github.com/jeremy665/au-midmarket-ai-governance-benchmarks
 theme:
   name: readthedocs
 nav:
   - Overview: index.md
+  - AI Automation Agency vs In-House: ai-automation-agency-vs-in-house-australia.md
   - Privacy Act 1988 & APPs: privacy-act-1988.md
   - Automation vs Agentic AI: automation-vs-agentic.md
   - Australian Cities & Stacks: australian-cities-and-stacks.md
